@@ -2,7 +2,7 @@
 [![Website](https://img.shields.io/badge/View-Website-blue)](https://hassanghayas.github.io/R-Workshop/)
 [![GitHub](https://img.shields.io/badge/GitHub-Repository-black?logo=github)](https://github.com/hassanghayas/R-Workshop)
 
-# 📊 Introduction to R for Biomedical Data Analysis Workshop
+# 📊 Introduction to R Programming Workshop
 
 ## R for Data Analysis & Visualization 
 
@@ -25,8 +25,8 @@ By the end of this workshop, participants will be able to:
 ---
 
 ## 🗓️ Workshop Schedule
-
-[Hamdard University - R for Data Analysis & Visualization Workshop-May 2026](workshops/Hamdard_University_2026.md)
+**[Department of Genetics, University of Karachi - Empowering Research through R Programming Workshop-December 2026](workshops/genetics_UoK_Dec2026.md)**  
+**[Hamdard University - R for Data Analysis & Visualization Workshop-May 2026](workshops/Hamdard_University_2026.md)**
 
 ## 📚 Workshop Contents
 
