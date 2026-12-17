@@ -2,7 +2,7 @@
 [![Website](https://img.shields.io/badge/View-Website-blue)](https://hassanghayas.github.io/R-Workshop/)
 [![GitHub](https://img.shields.io/badge/GitHub-Repository-black?logo=github)](https://github.com/hassanghayas/R-Workshop)
 
-# 📊 Introduction to R Programming Workshop
+# 📊 Empowering Research through R Programming
 
 ## R for Data Analysis & Visualization 
 
@@ -25,8 +25,8 @@ By the end of this workshop, participants will be able to:
 ---
 
 ## 🗓️ Workshop Schedule
-**[Department of Genetics, University of Karachi - Empowering Research through R Programming Workshop-December 2026](workshops/genetics_UoK_Dec2026.md)**  
-**[Hamdard University - R for Data Analysis & Visualization Workshop-May 2026](workshops/Hamdard_University_2026.md)**
+ - **[Department of Genetics, University of Karachi - Empowering Research through R Programming Workshop-December 2026](workshops/genetics_UoK_Dec2026.md)**  
+ <!-- - **[Hamdard University - R for Data Analysis & Visualization Workshop-May 2026](workshops/Hamdard_University_2026.md)** -->
 
 ## 📚 Workshop Contents
 
@@ -50,7 +50,7 @@ By the end of this workshop, participants will be able to:
 
 ### 3️⃣ [Graphical Data Visualization](https://hassanghayas.github.io/R-Workshop/Lesson3_data_visualization.html)
 
-📥 [Download Dataset](https://raw.githubusercontent.com/hassanghayas/R-Workshop/main/data/cleaned_dummy_patient_data_R_workshop.xlsx) for this practical session
+📥 [Download Cleaned Dataset](https://raw.githubusercontent.com/hassanghayas/R-Workshop/main/data/cleaned_dummy_patient_data_R_workshop.xlsx) for this practical session
 - Histograms
 - Boxplots
 - Bar charts
