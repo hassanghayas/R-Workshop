@@ -47,10 +47,11 @@ By the end of this workshop, participants will be able to:
 - Working with dates and calculating age
 
 ---
+<!-- ### 3️⃣ [Graphical Data Visualization](https://hassanghayas.github.io/R-Workshop/Lesson3_data_visualization.html) -->
+### 3️⃣ [Graphical Data Visualization](https://hassanghayas.github.io/R-Workshop/Lesson3_data_visualization_genetics.html)
 
-### 3️⃣ [Graphical Data Visualization](https://hassanghayas.github.io/R-Workshop/Lesson3_data_visualization.html)
-
-📥 [Download Cleaned Dataset](https://raw.githubusercontent.com/hassanghayas/R-Workshop/main/data/cleaned_dummy_patient_data_R_workshop.xlsx) for this practical session
+<!-- 📥 [Download Cleaned Dataset](https://raw.githubusercontent.com/hassanghayas/R-Workshop/main/data/cleaned_dummy_patient_data_R_workshop.xlsx) for this practical session -->
+📥 [Download Gene Expression Dataset](https://raw.githubusercontent.com/hassanghayas/R-Workshop/main/data/gene_expression_data.csv) for this practical session
 - Histograms
 - Boxplots
 - Bar charts
