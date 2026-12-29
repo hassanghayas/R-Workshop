@@ -1,4 +1,4 @@
-# Deparmtent of Genetics, University of Karachi R Workshop 2026
+# Department of Genetics, University of Karachi R Workshop 2026
 
 📍 Venue: Department of Genetics  
 📅 Date: 31st December 2026  
