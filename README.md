@@ -98,7 +98,7 @@ install.packages(c(
 
 ---
 
-### 5️⃣ Mini Practical Exercise
+### 5️⃣ [Mini Practical Exercise](exercise.md)
 Participants will:
 - Clean a dataset
 - Create graphs
