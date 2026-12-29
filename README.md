@@ -28,6 +28,35 @@ By the end of this workshop, participants will be able to:
  - **[Department of Genetics, University of Karachi - Empowering Research through R Programming Workshop-December 2026](workshops/genetics_UoK_Dec2026.md)**  
  <!-- - **[Hamdard University - R for Data Analysis & Visualization Workshop-May 2026](workshops/Hamdard_University_2026.md)** -->
 
+
+## 💻 Requirements
+
+Please install the following before the workshop:
+
+### Software
+- [R](https://cran.r-project.org/)
+- [RStudio](https://posit.co/download/rstudio-desktop/)
+
+---
+
+## 📦 Required R Packages
+
+Run the following command in R before the workshop:
+
+```r
+install.packages(c(
+  "tidyverse",
+  "ggplot2",
+  "dplyr",
+  "lubridate",
+  "readxl"
+  "writexl",
+  "palmerpenguins"
+))
+```
+
+---
+
 ## 📚 Workshop Contents
 
 ### 1️⃣ [Getting Started with R & RStudio](https://hassanghayas.github.io/R-Workshop/Lesson1_working_in_R.html)
@@ -78,33 +107,6 @@ Participants will:
 
 ---
 
-## 💻 Requirements
-
-Please install the following before the workshop:
-
-### Software
-- [R](https://cran.r-project.org/)
-- [RStudio](https://posit.co/download/rstudio-desktop/)
-
----
-
-## 📦 Required R Packages
-
-Run the following command in R before the workshop:
-
-```r
-install.packages(c(
-  "tidyverse",
-  "ggplot2",
-  "dplyr",
-  "lubridate",
-  "readxl"
-  "writexl",
-  "palmerpenguins"
-))
-```
-
----
 
 ## ▶️ How to Use the Workshop Materials
 
@@ -131,6 +133,7 @@ install.packages(c(
 ├── data/
 │   └──sample_data.csv
 ├── workshops/
+    ├──genetics_UoK_Dec2026.md
 │   └──Hamdard_University_2026.md
 └── README.md
 ```
