@@ -49,7 +49,7 @@ install.packages(c(
   "ggplot2",
   "dplyr",
   "lubridate",
-  "readxl"
+  "readxl",
   "writexl",
   "palmerpenguins"
 ))
